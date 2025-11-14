@@ -1,0 +1,61 @@
+# Python virtual environment
+bin/
+include/
+lib/
+lib64/
+share/
+pyvenv.cfg
+*.pyc
+__pycache__/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Model files (optional - uncomment if you want to exclude large model files)
+*.h5
+*.keras
+*.pb
+
+# macOS
+.DS_Store
+
+# Data files (optional - uncomment if datasets are too large)
+# *.tar.gz
+# *.zip
+
+# Python cache
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
